@@ -8,8 +8,8 @@ redirect_from:
 
 ---
 
-* **Postdoctoral Researcher** - Advisor : [Prof. Ching-pei Lee](https://leepei.github.io/)
-* 統計数理研究所 (Institute of Statistical Mathematics)
+* **Postdoctoral Researcher**, [Institute of Statistical Mathematics](https://www.ism.ac.jp/), Jan 2026 - Now
+    * Advisor : [Prof. Ching-pei Lee](https://leepei.github.io/)
 * Email: alexander.lim@ism.ac.jp
 
 ------
