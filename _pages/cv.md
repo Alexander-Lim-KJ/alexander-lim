@@ -59,6 +59,9 @@ Publications
   
 Talks
 ======
+* **SIAM Conference on Optimization**, 2026 ([OP26](https://www.siam.org/conferences-events/siam-conferences/op26/))
+    * University of Edinburgh, Edinburgh, United Kingdom
+
 * **ARC Training Centre in OPTIMA Seminar**, 2025 ([OPTIMA 2025](https://optima.org.au/outreach-and-events/))
     * Invited Speaker (Online) 
 
